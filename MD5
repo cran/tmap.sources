@@ -1,0 +1,10 @@
+02e39d8b0a24f505c628f595579f78b8 *DESCRIPTION
+25af96d5cdcc0050db1caca636d7b151 *NAMESPACE
+e4e4921eb84dd3308a472da4c1df11cb *R/funs_pmtiles.R
+b32cc59beade64226bb916fdc2b0b975 *R/funs_pmtiles2.R
+da1b4ddc6b8b33ef5175610a00219dcf *R/spatial_character.R
+76042b89261642af9ec8c54bcceef80d *R/tmap_source.R
+d71dd5c40a4e8cb68ca10d9316de656d *man/figures/logo.png
+96a3fbd5f1e74b2fdb2f0e19636f9f9c *man/tmap_src_accessors.Rd
+1c2f62c969a69ed86e1b82f68aa8fd95 *man/tmap_src_meta.Rd
+7526d31d9863e6c5628303d981d38df5 *man/tmap_src_overture.Rd
