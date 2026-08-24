@@ -1,10 +1,11 @@
-02e39d8b0a24f505c628f595579f78b8 *DESCRIPTION
+39f9a8a272a903e99a2d2541a2cd3377 *DESCRIPTION
 25af96d5cdcc0050db1caca636d7b151 *NAMESPACE
+1fec890a713782cb0145b14acfb49954 *NEWS.md
 e4e4921eb84dd3308a472da4c1df11cb *R/funs_pmtiles.R
-b32cc59beade64226bb916fdc2b0b975 *R/funs_pmtiles2.R
+d83369cb33c76e5c6a46d9eac672feca *R/funs_pmtiles2.R
 da1b4ddc6b8b33ef5175610a00219dcf *R/spatial_character.R
 76042b89261642af9ec8c54bcceef80d *R/tmap_source.R
 d71dd5c40a4e8cb68ca10d9316de656d *man/figures/logo.png
-96a3fbd5f1e74b2fdb2f0e19636f9f9c *man/tmap_src_accessors.Rd
-1c2f62c969a69ed86e1b82f68aa8fd95 *man/tmap_src_meta.Rd
-7526d31d9863e6c5628303d981d38df5 *man/tmap_src_overture.Rd
+6028d0ac2013ed8c56b44fdd79889d63 *man/tmap_src_accessors.Rd
+a113de9b3dfc0b955c33f3819d483b08 *man/tmap_src_meta.Rd
+08ac2a6b46b3f6de6cba713d7e680273 *man/tmap_src_overture.Rd

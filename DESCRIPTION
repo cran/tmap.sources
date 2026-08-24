@@ -1,6 +1,6 @@
 Package: tmap.sources
 Title: Data Sources for 'tmap'
-Version: 0.1
+Version: 0.1-1
 Authors@R: c(
 	person("Martijn", "Tennekes", email = "mtennekes@gmail.com", role = c("aut", "cre"))
 	)
@@ -21,8 +21,8 @@ URL: https://github.com/r-tmap/tmap.sources
 BugReports: https://github.com/r-tmap/tmap.sources/issues
 Config/roxygen2/version: 8.0.0
 NeedsCompilation: no
-Packaged: 2026-05-28 08:29:14 UTC; mtes
+Packaged: 2026-08-24 12:55:39 UTC; mtes
 Author: Martijn Tennekes [aut, cre]
 Maintainer: Martijn Tennekes <mtennekes@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-06-01 08:40:02 UTC
+Date/Publication: 2026-08-24 13:20:02 UTC
